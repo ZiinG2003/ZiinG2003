@@ -1,35 +1,48 @@
-# Hi, I'm ZiinG2003 
+<div align="center">
 
-**Embedded Systems & Hardware Engineer** based in Ho Chi Minh City, Vietnam.  
-I design full-stack hardware-to-software systems — from multi-layer PCBs in Altium Designer to embedded C/C++ firmware on STM32/ESP32 and Python control tools.
+<!-- Banner / Header (Bạn có thể thay link ảnh banner riêng sau) -->
+<h1>👋 Hi, I'm ZiinG2003</h1>
+<h3>⚡ Embedded Systems & Hardware Design Engineer</h3>
+<p>
+  <strong>PCB Design (Altium Designer)</strong> • <strong>STM32 & ESP32 Firmware</strong> • <strong>Industrial RS485 / LoRa</strong> • <strong>Full-Stack IoT</strong>
+</p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/Location-Ho_Chi_Minh_City,_Vietnam-blue?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Hardware_to_Firmware-orange?style=for-the-badge&logo=circuitverse&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=ZiinG2003&style=for-the-badge&color=0e75b6" alt="Profile views" />
+</p>
 
-###Tech Stack & Tools
-
-- **Hardware / PCB Design:** Altium Designer, Schematic Capture, Custom Footprints, 3D PCB Layout
-- **Microcontrollers & Embedded:** STM32 (F103 / F4 / MP13), ESP32 / ESP32-C3 / ESP32-S3, Arduino, Raspberry Pi
-- **Protocols & Interfaces:** RS485 (OSDP), LoRa 433MHz, UART, SPI, I2C, IR, MQTT / Webhooks
-- **Software & Firmware:** C / C++, Python, STM32CubeMX, Keil uVision, PlatformIO, Git
-- **Web & Self-Hosting:** HTML/CSS/JS, Python Backend, Cloudflare Workers, Linux (Debian)
-
----
-
-###Featured Projects
-
-- **T12 Soldering Station (`Soldering_Station`)**  
-  Custom STM32-based Open-T12 soldering station PCB designed in Altium Designer (AOD403 P-channel MOSFET, MCP601 op-amp).
-- **ESP32 RS485 Relay Controller (`ESP32-Controller`)**  
-  Industrial relay control board featuring ESP32 and RS485 communication interface (Schematic & PCB in Altium Designer).
-- **Wireless LoRa Fire Alarm Prototype**  
-  STM32 + Ebyte E32 433MHz LoRa UART modules in a star topology.
-- **Industrial I/O & OSDP Firmware (`LKCU12`)**  
-  STM32F103 firmware supporting 12 inputs, 12 FET/relay outputs, RS485 OSDP protocol, custom UART bootloader, and Python control panel.
-- **Sổ ăn trưa (`havelunch`)**  
-  Self-hosted Python lunch-tracking web app running on Raspberry Pi 3 / Cloudflare Workers.
+</div>
 
 ---
 
-### 📫 Contact
-- **GitHub:** [@ZiinG2003](https://github.com/ZiinG2003)
-- **Location:** Ho Chi Minh City, Vietnam
+## 🧠 Core Expertise
+
+- **Hardware & PCB Engineering:** Multi-layer PCB layout, schematic capture, custom footprint creation (castellated/SMD), power supply & MOSFET/Op-Amp driver circuits, reverse engineering.
+- **Embedded Firmware:** Bare-metal & HAL firmware development, custom UART bootloaders, RS485 (OSDP) industrial communication, LoRa 433MHz wireless networks, HUB75 LED matrix driving, IR protocols.
+- **Software & IoT Integration:** Python desktop control tools, Web-based device configuration portals, self-hosted web services on Linux/Raspberry Pi & Cloudflare Workers.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🔌 Hardware, EDA & Microcontrollers
+![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+
+### 🧰 Development & Infrastructure
+![Keil uVision](https://img.shields.io/badge/Keil_uVision-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=platformio&logoColor=white)
+![VS Code](
